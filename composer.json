@@ -21,7 +21,6 @@
         "mglaman/drupal-check": "^1.5",
         "palantirnet/phing-drush-task": "^1.1",
         "pear/http_request2": "^2.3",
-        "pear/versioncontrol_git": "@dev",
         "phing/phing": "^2.14",
         "phpmd/phpmd": "^2.13",
         "phpspec/prophecy-phpunit": "^2"
@@ -36,8 +35,7 @@
         "allow-plugins": {
             "cweagans/composer-patches": true,
             "dealerdirect/phpcodesniffer-composer-installer": true,
-            "phing/phing-composer-configurator": true,
-            "symfony/runtime": true
+            "phing/phing-composer-configurator": true
         }
     },
     "extra": {
