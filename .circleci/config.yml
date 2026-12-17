@@ -26,7 +26,11 @@ jobs:
             sudo apt-get update && sudo apt-get install -y libpng-dev default-mysql-client
       - run:
           name: Use corepack to ensure the correct yarn version
-          command: corepack enable
+          # Node 25+ no longer bundles corepack. Install it per user, since a global
+          # install collides with the image's yarn and pnpm shims.
+          command: |
+            npm install -g corepack --prefix "$HOME/.local"
+            corepack enable --install-directory="$HOME/bin"
       - run:
           name: Configure PHP
           command: |

@@ -15,7 +15,7 @@
         "composer-runtime-api": "^2.2.2",
         "cweagans/composer-patches": "^1.7",
         "dmore/behat-chrome-extension": "^1.4",
-        "drupal/coder": "^9.0",
+        "drupal/coder": "^8.3.6 || ^9.0",
         "drush/drush": "^13",
         "genesis/behat-fail-aid": "^3.7",
         "mglaman/drupal-check": "^1.5",
